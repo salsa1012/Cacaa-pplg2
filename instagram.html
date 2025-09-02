@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>galeri produk sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Instagram Header -->
+  <div class="header">
+    <h1>Instagram</h1>
+    <div class="header-icons">
+      <img src="lovee.png" alt="heart">
+      <img src="pesann.png" alt="message">
+    </div>
+  </div>
+
+  <!-- Stories -->
+  <div class="stories">
+    <div class="story">
+      <img src="cimit.jpg" alt="Story">
+      <p>achqeela</p>
+    </div>
+    <div class="story">
+      <img src="mingyu.jpg" alt="Story">
+      <p>pacarr</p>
+    </div>
+    <div class="story">
+      <img src="lipo.jpg" alt="Story">
+      <p>lipoimutt</p>
+    </div>
+    <div class="story">
+      <img src="thv.jpg" alt="Story">
+      <p>thv</p>
+    </div>
+    
+  </div>
+
+  <!-- Feed Post -->
+  <div class="post">
+    <div class="post-header">
+      <img src="cimit.jpg" class="avatar" alt="avatar">
+      <span class="achqeela">achqeela.aza</span>
+    </div>
+    <img src="qeel.jpg" class="post-image" alt="Post Image">
+    <div class="post-actions">
+      <img src="images.png" alt="2,5jt">
+      <img src="komenn.png" alt="1155">
+      <img src="share.jpg" alt="share">
+    </div>
+    <p class="likes">Liked by <strong>thv</strong> and others</p>
+    <p class="caption"><strong>lipoimutt</strong> OMG SO BEAUTIFULL😻😻</p>
+  </div>
+
+  <!-- Bottom Navigation -->
+  <div class="bottom-nav">
+    <img src="home.png" alt="home">
+    <img src="searc.png" alt="search">
+    <img src="tambahh.jpg" alt="tambah">
+    <img src="reels.png" alt="reels">
+    <img src="cimit.jpg" class="nav-avatar" alt="profile">
+  </div>
+
+  
+<!-- Popup Story -->
+<div id="storyPopup">
+  <span class="close-btn" onclick="closeStory()"></span>
+  <img id="popupImage" src="" alt="Story Image" />
+</div>
+
+<script>
+  const stories = document.querySelectorAll('.story');
+  stories.forEach(story => {
+    story.addEventListener('click', () => {
+      const imgSrc = story.querySelector('img').src;
+      const popup = document.getElementById('storyPopup');
+      const popupImage = document.getElementById('popupImage');
+
+      popupImage.src = imgSrc;
+      popup.style.display = 'flex';
+    });
+  });
+
+  function closeStory() {
+    document.getElementById('storyPopup').style.display = 'none';
+  }
+</script>
+
+</body>
+</html>

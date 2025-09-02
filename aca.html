@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMK Yadika Soreang</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: white;
+      padding: 10px 30px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 999;     
+    }
+
+    .navbar .logo {
+      display: flex;
+      align-items: center;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .navbar .logo img {
+      height: 40px;
+      margin-right: 10px;
+    }
+
+    .navbar nav {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .navbar nav a {
+      text-decoration: none;
+      color: #333;
+      padding: 8px 12px;
+      font-weight: 500;
+      position: relative;
+    }
+
+    .navbar nav a:hover {
+      color: #007bff;
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background-color: #fff;
+      min-width: 150px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      z-index: 1;
+    }
+
+    .dropdown-content a {
+      display: block;
+      padding: 10px;
+      color: #333;
+      text-decoration: none;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #f0f0f0;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    .navbar .buttons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .navbar .buttons a {
+      text-decoration: none;
+      background-color: #0d6efd;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 25px;
+      font-weight: bold;
+    }
+
+    .navbar .buttons a:hover {
+      background-color: #0056b3;
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .navbar nav, .navbar .buttons {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+      }
+
+      .navbar nav {
+        gap: 10px;
+        margin-top: 10px;
+      }
+
+      .navbar .buttons {
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo yadika (1).png" alt="Logo SMK" />
+      SMK Yadika Soreang
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <div class="dropdown">
+        <a href="#">Jurusan ▾</a>
+        <div class="dropdown-content">
+          <a href="#">PPLG</a>
+          <a href="#">AKUTANSI</a>
+          <a href="#">PERHOTELAN</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <a href="#">Pojok Siswa ▾</a>
+        <div class="dropdown-content">
+          <a href="#">EKSTRAKULIKULER</a>
+          <a href="#">PENGHARGAAN</a>
+        </div>
+      </div>
+      <a href="#">Profile</a>
+      <a href="#">Pendaftaran</a>
+    </nav>
+    <div class="buttons">
+      <a href="#">PPDB</a>
+      <a href="#">Login</a>
+    </div>
+  </header>
+
+</body>
+</html>
